@@ -50,6 +50,7 @@
     {"id":{"name":"fnt_botaoMenor","path":"fonts/fnt_botaoMenor/fnt_botaoMenor.yy",},},
     {"id":{"name":"fnt_pontos","path":"fonts/fnt_pontos/fnt_pontos.yy",},},
     {"id":{"name":"fnt_titulo","path":"fonts/fnt_titulo/fnt_titulo.yy",},},
+    {"id":{"name":"Proximos Passos","path":"notes/Proximos Passos/Proximos Passos.yy",},},
     {"id":{"name":"obj_arvore","path":"objects/obj_arvore/obj_arvore.yy",},},
     {"id":{"name":"obj_botao_efeito","path":"objects/obj_botao_efeito/obj_botao_efeito.yy",},},
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},

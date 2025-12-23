@@ -5,3 +5,6 @@ global.level = 1;
 global.pontos_necessarios = [100, 250, 500, 800, 1000, 1500, 2000, 2500, 3000, 5000];
 global.coletaveis = 0;
 global.transicao_ativa = false;
+global.itens_bloqueado = [false, true, true];
+global.sprite_player = Coruja;
+global.efeitoOn = true;

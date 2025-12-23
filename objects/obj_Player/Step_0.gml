@@ -9,3 +9,6 @@ if (image_index >= image_number - 1) {
 if(global.perdeu) {
 	image_angle += 6;
 } 
+
+//Quando perder treme a tela:
+tremorTela();

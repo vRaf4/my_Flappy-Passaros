@@ -18,3 +18,6 @@ if(global.transicao_ativa) {
 	//acabar de acontecer a transição 2; pois é no fim dela que tem uma 
 	//função que diz se a transição aconteceu ou não;
 }
+
+//Executando a função para desligar ou ligar o efeito:
+On_Off_Efeitos();

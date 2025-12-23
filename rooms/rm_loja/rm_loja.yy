@@ -90,11 +90,11 @@
         {"name":"param_dragcoeff","type":0,"value":"1",},
         {"name":"param_grav_accel","type":0,"value":"300",},
         {"name":"param_debug_grid","type":0,"value":"0",},
-      ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":false,},
+      ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMREffectLayer":"","%Name":"Efeito2","depth":200,"effectEnabled":true,"effectType":"_filter_vignette","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Efeito2","properties":[
-        {"name":"g_VignetteEdges","type":0,"value":"0.5",},
-        {"name":"g_VignetteEdges","type":0,"value":"1.2",},
-        {"name":"g_VignetteSharpness","type":0,"value":"2",},
+        {"name":"g_VignetteEdges","type":0,"value":"0.55",},
+        {"name":"g_VignetteEdges","type":0,"value":"1.25",},
+        {"name":"g_VignetteSharpness","type":0,"value":"2.76",},
         {"name":"g_VignetteTexture","type":2,"value":"_filter_vignette_texture",},
       ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Loja","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
@@ -106,11 +106,13 @@
         {"$GMRInstance":"v4","%Name":"inst_2563756B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":0.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2563756B","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_preco","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"10",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_bloquado","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"true",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_indice","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":308.0,"y":188.0,},
         {"$GMRInstance":"v4","%Name":"inst_E237050","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_E237050","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_sprite","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resource":{"name":"Carcara","path":"sprites/Carcara/Carcara.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Carcara",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_preco","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"20",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_bloquado","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"true",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_itens_loja","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"propertyId":{"name":"_indice","path":"objects/obj_itens_loja/obj_itens_loja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":534.0,"y":188.0,},
       ],"layers":[],"name":"Loja","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Botoes","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[

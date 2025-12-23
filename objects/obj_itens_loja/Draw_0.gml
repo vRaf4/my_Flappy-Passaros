@@ -1,5 +1,5 @@
 
-draw_sprite_ext(spr_bloqueado, _bloquado, x, y, 3, 3, 0, c_white, 1);
+draw_sprite_ext(spr_bloqueado, _bloqueado, x, y, 3, 3, 0, c_white, varAlpha);
 //Se desenhando:
 draw_self();
 

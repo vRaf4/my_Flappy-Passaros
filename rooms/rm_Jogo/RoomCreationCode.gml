@@ -11,3 +11,6 @@ randomise();
 
 //Quando iniciar a room, vai acontecer a transição:
 layer_sequence_create("Transicao1", 0, 0, sqn_transicao2);
+
+//Executando a função para desligar ou ligar o efeito:
+On_Off_Efeitos();

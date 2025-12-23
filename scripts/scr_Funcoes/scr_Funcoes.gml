@@ -41,4 +41,17 @@ function proximaRoom(){
 function endTransicao2(){
 	global.transicao_ativa = false;
 }
+
+function On_Off_Efeitos () {
+	layer_enable_fx("Efeito_folha" , global.efeitoOn);
+	layer_enable_fx("Efeito2" , global.efeitoOn);
+	layer_enable_fx("bg_arvores" , global.efeitoOn);
+	layer_enable_fx("Efeito1" , global.efeitoOn);
+	layer_enable_fx("Inimigos" , global.efeitoOn);
+	layer_enable_fx("Coletavel" , global.efeitoOn);
+}
 	
+function tremorTela() {
+	//Se ele perder, treme a tela:
+	layer_enable_fx("Efeito_tremor" , global.perdeu);
+}

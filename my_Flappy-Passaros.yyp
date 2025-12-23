@@ -45,6 +45,7 @@
   "name":"my_Flappy-Passaros",
   "resources":[
     {"id":{"name":"fnt_pontos","path":"fonts/fnt_pontos/fnt_pontos.yy",},},
+    {"id":{"name":"fnt_titulo","path":"fonts/fnt_titulo/fnt_titulo.yy",},},
     {"id":{"name":"obj_arvore","path":"objects/obj_arvore/obj_arvore.yy",},},
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},
     {"id":{"name":"obj_Coletavel","path":"objects/obj_Coletavel/obj_Coletavel.yy",},},
@@ -55,6 +56,7 @@
     {"id":{"name":"rm_Jogo","path":"rooms/rm_Jogo/rm_Jogo.yy",},},
     {"id":{"name":"scr_Funcoes","path":"scripts/scr_Funcoes/scr_Funcoes.yy",},},
     {"id":{"name":"scr_Global","path":"scripts/scr_Global/scr_Global.yy",},},
+    {"id":{"name":"sqn_Titulo","path":"sequences/sqn_Titulo/sqn_Titulo.yy",},},
     {"id":{"name":"snd_fundo","path":"sounds/snd_fundo/snd_fundo.yy",},},
     {"id":{"name":"snd_hit","path":"sounds/snd_hit/snd_hit.yy",},},
     {"id":{"name":"snd_levelup","path":"sounds/snd_levelup/snd_levelup.yy",},},

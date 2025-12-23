@@ -1,3 +1,3 @@
-room_goto(rm_Jogo);
+room_goto(global.destino);
 
 reset_valores();

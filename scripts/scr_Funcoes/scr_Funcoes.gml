@@ -16,6 +16,7 @@ function perdeu_jogo(){
 		layer_hspeed("bg_reflexo_arvores", 0);
 		layer_hspeed("bg_reflexo2", 0);
 		
+		global.destino = rm_Inicio;
 		alarm[0] = game_get_speed(gamespeed_fps);
 		//room_goto(global.destino);
 		
@@ -27,5 +28,9 @@ function reset_valores(){
 		//Resetando os pontos:
 		global.pontos = 0;
 		global.level = 1;
+}
+
+function irParaRoom(){
+	global.destino = _destino;
 }
 	

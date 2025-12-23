@@ -54,9 +54,11 @@
     {"id":{"name":"obj_Player","path":"objects/obj_Player/obj_Player.yy",},},
     {"id":{"name":"rm_Inicio","path":"rooms/rm_Inicio/rm_Inicio.yy",},},
     {"id":{"name":"rm_Jogo","path":"rooms/rm_Jogo/rm_Jogo.yy",},},
+    {"id":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
     {"id":{"name":"scr_Funcoes","path":"scripts/scr_Funcoes/scr_Funcoes.yy",},},
     {"id":{"name":"scr_Global","path":"scripts/scr_Global/scr_Global.yy",},},
     {"id":{"name":"sqn_Titulo","path":"sequences/sqn_Titulo/sqn_Titulo.yy",},},
+    {"id":{"name":"sqn_transicao1","path":"sequences/sqn_transicao1/sqn_transicao1.yy",},},
     {"id":{"name":"snd_fundo","path":"sounds/snd_fundo/snd_fundo.yy",},},
     {"id":{"name":"snd_hit","path":"sounds/snd_hit/snd_hit.yy",},},
     {"id":{"name":"snd_levelup","path":"sounds/snd_levelup/snd_levelup.yy",},},
@@ -84,6 +86,7 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_Inicio","path":"rooms/rm_Inicio/rm_Inicio.yy",},},
     {"roomId":{"name":"rm_Jogo","path":"rooms/rm_Jogo/rm_Jogo.yy",},},
+    {"roomId":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

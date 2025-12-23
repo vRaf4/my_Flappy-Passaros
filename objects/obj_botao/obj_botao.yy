@@ -33,6 +33,9 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"_texto","filters":[],"listItems":[],"multiselect":false,"name":"_texto","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"JOGAR","varType":2,},
     {"$GMObjectProperty":"v2","%Name":"_cor_texto","filters":[],"listItems":[],"multiselect":false,"name":"_cor_texto","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"$FFFFFFFF","varType":7,},
+    {"$GMObjectProperty":"v2","%Name":"_destino","filters":[
+        "GMRoom",
+      ],"listItems":[],"multiselect":false,"name":"_destino","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"rm_Inicio","path":"rooms/rm_Inicio/rm_Inicio.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"rm_Inicio","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

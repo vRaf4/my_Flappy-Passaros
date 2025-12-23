@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"fnt_pontos_1",
+  "%Name":"fnt_titulo",
   "AntiAlias":1,
   "applyKerning":0,
   "ascender":25,
@@ -117,7 +117,7 @@
   "last":0,
   "lineHeight":35,
   "maintainGms1Font":false,
-  "name":"fnt_pontos_1",
+  "name":"fnt_titulo",
   "parent":{
     "name":"Notes",
     "path":"folders/Notes.yy",

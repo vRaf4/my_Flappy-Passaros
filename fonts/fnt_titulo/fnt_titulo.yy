@@ -217,8 +217,8 @@
   "maintainGms1Font":false,
   "name":"fnt_titulo",
   "parent":{
-    "name":"Notes",
-    "path":"folders/Notes.yy",
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
   },
   "pointRounding":0,
   "ranges":[

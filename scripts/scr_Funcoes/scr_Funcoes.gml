@@ -16,11 +16,14 @@ function perdeu_jogo(){
 		layer_hspeed("bg_reflexo_arvores", 0);
 		layer_hspeed("bg_reflexo2", 0);
 		
+		//Ele vai para room inicio:
 		global.destino = rm_Inicio;
+		
 		alarm[0] = game_get_speed(gamespeed_fps);
 		//room_goto(global.destino);
 		
-
+		//Quando perder vai rodar a sequence 1:
+		layer_sequence_create("Transicao1", 0, 0, sqn_transicao1);
 	}
 }
 
@@ -30,7 +33,12 @@ function reset_valores(){
 		global.level = 1;
 }
 
-function irParaRoom(){
-	global.destino = _destino;
+function proximaRoom(){
+	global.transicao_ativa = true;
+	room_goto(global.destino);
+}
+
+function endTransicao2(){
+	global.transicao_ativa = false;
 }
 	

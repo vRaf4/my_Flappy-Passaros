@@ -9,3 +9,12 @@ audio_stop_all();
 //Números aleatórios;
 randomise();
 
+//Se a transição ja tiver acontecido:
+if(global.transicao_ativa) {
+	//Ele toca a animação 2:
+	layer_sequence_create("Transicao1", 0, 0, sqn_transicao2);
+	//Neste caso quando perder e voltar para a room inicio;
+	//Só vai acontecer a transição 1 e voltar para a room, quando
+	//acabar de acontecer a transição 2; pois é no fim dela que tem uma 
+	//função que diz se a transição aconteceu ou não;
+}

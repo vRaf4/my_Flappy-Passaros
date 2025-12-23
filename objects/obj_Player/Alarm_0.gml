@@ -1,3 +1,3 @@
-room_goto(global.destino);
+proximaRoom();
 
 reset_valores();

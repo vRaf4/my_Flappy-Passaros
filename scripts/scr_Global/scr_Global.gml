@@ -8,3 +8,4 @@ global.transicao_ativa = false;
 global.itens_bloqueado = [false, true, true];
 global.sprite_player = Coruja;
 global.efeitoOn = true;
+global.lista_player = [Coruja, arara, Carcara];

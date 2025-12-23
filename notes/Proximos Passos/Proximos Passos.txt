@@ -1,0 +1,4 @@
+Algumas alterações que quero fazer:
+
+- Mudar alguma caracteristica para cada sprite comprada;
+como altura do pulo, gravidade;

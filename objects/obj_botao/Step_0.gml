@@ -1,0 +1,10 @@
+//Neste código:
+//Vai receber um lerp que vai da escala atual que ele está;
+//Como ela aumenta quando passa o mouse, ela fica em '1.5';
+//Então ela vai de 1.5 até o tamanho padrão dela que foi salvo na variável 
+//escala_x e y também;
+//Como roda no step, ele semore vai voltar pro tamanho original;
+image_xscale = lerp(image_xscale, escala_x, 0.1);
+image_yscale = lerp(image_yscale, escala_y, 0.1);
+
+

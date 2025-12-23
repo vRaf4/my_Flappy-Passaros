@@ -1,0 +1,1 @@
+//instance_create_layer(x,y, "Coletavel", obj_Coletavel_exp);
